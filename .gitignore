@@ -1,0 +1,17 @@
+# Media & binary outputs
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.pcm
+*.webm
+
+# Secrets & credentials (NEVER commit!)
+.env
+client_secret*.json
+token*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
